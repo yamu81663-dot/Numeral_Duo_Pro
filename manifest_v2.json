@@ -3,16 +3,14 @@
     "id": "979883425857",
     "restype": "watchface",
     "name": "双行数字Pro",
-    "description": "双行数字Pro——自由配色的简约大数字表盘\n交流群：1044352585",
+    "description": "双行数字Pro——自由配色的简约大数字表盘。通过调色盘，搭配上万种专属配色。\nQQ群和APP请看上方。推荐下载APP，通过APP内的配色广场获取分享码。",
     "preview": [
-      "media/2878455C954C666B192DF699B70DF056.jpg",
-      "media/5830F34F8C2CEB9C353359FF08EFF9C9.jpg",
-      "media/C2079C09823551D47DC424C7454389B9.jpg",
-      "media/sharecodes_layout.png",
-      "media/56D5210F14AE03AC2565327C5906E195.jpg"
+      "media/5332.png",
+      "media/5301.gif",
+      "media/5302.gif"
     ],
-    "icon": "media/无标题26_20261025155059.png",
-    "cover": "media/无标题18_20261025183135.png",
+    "icon": "media/5333.png",
+    "cover": "media/5293.png",
     "author": [
       {
         "name": "bandbbs_2052034",
@@ -25,14 +23,23 @@
       "title": "加入迟雪的群聊",
       "url": "https://qm.qq.com/q/fkQ6n6LxS2",
       "icon": "chat-circle-dots"
+    },
+    {
+      "title": "下载APP",
+      "url": "https://pan.quark.cn/s/6391af0e8aa9",
+      "icon": "arrow-circle-down"
     }
   ],
   "downloads": {
     "xmb9p": {
-      "version": "1.3.7",
-      "file_name": "downloads/双行数字Pro.face",
-      "versionCode": 66311,
+      "version": "2.0.0",
+      "file_name": "downloads/双行数字Pro(1).face",
+      "versionCode": 131072,
       "updatelogs": [
+        {
+          "version": "2.0.0",
+          "content": "本次更新升级了2.0版本，修改了全新的UI与操作逻辑。\n·修复息屏不显示的问题\n·增加了初始引导\n·增加了两种数字样式\n·增加了进入设置方式的自定义\n·增加了恢复默认\n·优化了调色板和RGB调色界面\n·优化了配色管理界面\n·重制分享码功能\n·重做数字尺寸\n·增加了包体大小:D"
+        },
         {
           "version": "1.3.7",
           "content": "修复RGB模式下颜色变换过于缓慢的问题"
@@ -64,10 +71,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.3.7",
-      "file_name": "downloads/双行数字Pro-xmb10p.face",
-      "versionCode": 66311,
+      "version": "2.0.0",
+      "file_name": "downloads/双行数字Pro(1).face",
+      "versionCode": 131072,
       "updatelogs": [
+        {
+          "version": "2.0.0",
+          "content": "本次更新升级了2.0版本，修改了全新的UI与操作逻辑。\n·修复息屏不显示的问题\n·增加了初始引导\n·增加了两种数字样式\n·增加了进入设置方式的自定义\n·增加了恢复默认\n·优化了调色板和RGB调色界面\n·优化了配色管理界面\n·重制分享码功能\n·重做数字尺寸\n·增加了包体大小:D"
+        },
         {
           "version": "1.3.7",
           "content": "修复RGB模式下颜色变换过于缓慢的问题"
