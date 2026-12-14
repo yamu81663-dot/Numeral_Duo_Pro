@@ -32,10 +32,14 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "2.0.0",
-      "file_name": "downloads/双行数字Pro(1).face",
-      "versionCode": 131072,
+      "version": "2.0.1",
+      "file_name": "downloads/双行数字Pro9P.face",
+      "versionCode": 131073,
       "updatelogs": [
+        {
+          "version": "2.0.1",
+          "content": "·修复了9Pro部分界面显示异常的问题\n·修复了9Pro动画渲染异常的问题\n·修复了9Pro开关异常的问题\n·新增了选择壁纸功能\n·优化了部分结构"
+        },
         {
           "version": "2.0.0",
           "content": "本次更新升级了2.0版本，修改了全新的UI与操作逻辑。\n·修复息屏不显示的问题\n·增加了初始引导\n·增加了两种数字样式\n·增加了进入设置方式的自定义\n·增加了恢复默认\n·优化了调色板和RGB调色界面\n·优化了配色管理界面\n·重制分享码功能\n·重做数字尺寸\n·增加了包体大小:D"
@@ -71,10 +75,14 @@
       ]
     },
     "xmb10p": {
-      "version": "2.0.0",
-      "file_name": "downloads/双行数字Pro(1).face",
-      "versionCode": 131072,
+      "version": "2.0.1",
+      "file_name": "downloads/双行数字Pro10P.face",
+      "versionCode": 131073,
       "updatelogs": [
+        {
+          "version": "2.0.1",
+          "content": "·修复了9Pro部分界面显示异常的问题\n·修复了9Pro动画渲染异常的问题\n·修复了9Pro开关异常的问题\n·新增了选择壁纸功能\n·优化了部分结构"
+        },
         {
           "version": "2.0.0",
           "content": "本次更新升级了2.0版本，修改了全新的UI与操作逻辑。\n·修复息屏不显示的问题\n·增加了初始引导\n·增加了两种数字样式\n·增加了进入设置方式的自定义\n·增加了恢复默认\n·优化了调色板和RGB调色界面\n·优化了配色管理界面\n·重制分享码功能\n·重做数字尺寸\n·增加了包体大小:D"
@@ -110,5 +118,11 @@
       ]
     }
   },
-  "ext": {}
+  "ext": {
+    "forceUpdate": {
+      "version": "2.0.1",
+      "strategy": "prompt",
+      "reason": "建议9Pro用户尽快更新。"
+    }
+  }
 }
