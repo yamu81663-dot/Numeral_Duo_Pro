@@ -10,7 +10,7 @@
       "media/5302.gif"
     ],
     "icon": "media/5333.png",
-    "cover": "media/5293.png",
+    "cover": "media/5501.png",
     "author": [
       {
         "name": "bandbbs_2052034",
@@ -32,10 +32,14 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "2.0.1",
+      "version": "2.0.2",
       "file_name": "downloads/双行数字Pro9P.face",
-      "versionCode": 131073,
+      "versionCode": 131074,
       "updatelogs": [
+        {
+          "version": "2.0.2",
+          "content": "·修复了壁纸选择界面没有删除按钮的问题\n·优化了壁纸投递\n·新增壁纸调节功能，支持三档模糊，9档压暗\n·新增清空壁纸，快速清理"
+        },
         {
           "version": "2.0.1",
           "content": "·修复了9Pro部分界面显示异常的问题\n·修复了9Pro动画渲染异常的问题\n·修复了9Pro开关异常的问题\n·新增了选择壁纸功能，必须搭配双数Pro（安卓APP）使用。\n·优化了部分结构"
@@ -75,10 +79,14 @@
       ]
     },
     "xmb10p": {
-      "version": "2.0.1",
+      "version": "2.0.2",
       "file_name": "downloads/双行数字Pro10P.face",
-      "versionCode": 131073,
+      "versionCode": 131074,
       "updatelogs": [
+        {
+          "version": "2.0.2",
+          "content": "·修复了壁纸选择界面没有删除按钮的问题\n·优化了壁纸投递\n·新增壁纸调节功能，支持三档模糊，9档压暗\n·新增清空壁纸，快速清理"
+        },
         {
           "version": "2.0.1",
           "content": "·修复了9Pro部分界面显示异常的问题\n·修复了9Pro动画渲染异常的问题\n·修复了9Pro开关异常的问题\n·新增了选择壁纸功能，必须搭配双数Pro（安卓APP）使用。\n·优化了部分结构"
@@ -118,11 +126,5 @@
       ]
     }
   },
-  "ext": {
-    "forceUpdate": {
-      "version": "2.0.1",
-      "strategy": "prompt",
-      "reason": "建议9Pro用户尽快更新。"
-    }
-  }
+  "ext": {}
 }
