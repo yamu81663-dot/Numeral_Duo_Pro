@@ -3,7 +3,7 @@
     "id": "979883425857",
     "restype": "watchface",
     "name": "双行数字Pro",
-    "description": "双行数字Pro——自由配色的简约大数字表盘。通过调色盘，搭配上万种专属配色。\nQQ群和APP请看上方。推荐下载APP，通过APP内的配色广场获取分享码以及壁纸投递。",
+    "description": "双行数字Pro——自由配色的简约大数字表盘。通过调色盘，搭配上万种专属配色。\n配色分享/获取和壁纸投递依赖APP，请从上方链接获取。",
     "preview": [
       "media/5332.png",
       "media/5301.gif",
@@ -32,10 +32,14 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "2.0.2",
-      "file_name": "downloads/双行数字Pro9P.face",
-      "versionCode": 131074,
+      "version": "2.0.3",
+      "file_name": "downloads/双行数字Pro.face",
+      "versionCode": 131075,
       "updatelogs": [
+        {
+          "version": "2.0.3",
+          "content": "·移除了垃圾的分享码功能，改为二维码分享\n·优化了投递体验，请前往APP查看。\n·增加了RGB的输入功能，再也不怕调半天调不准了"
+        },
         {
           "version": "2.0.2",
           "content": "·修复了壁纸选择界面没有删除按钮的问题\n·优化了壁纸投递\n·新增壁纸调节功能，支持三档模糊，9档压暗\n·新增清空壁纸，快速清理"
@@ -79,10 +83,14 @@
       ]
     },
     "xmb10p": {
-      "version": "2.0.2",
-      "file_name": "downloads/双行数字Pro10P.face",
-      "versionCode": 131074,
+      "version": "2.0.3",
+      "file_name": "downloads/双行数字Pro-xmb10p.face",
+      "versionCode": 131075,
       "updatelogs": [
+        {
+          "version": "2.0.3",
+          "content": "·移除了垃圾的分享码功能，改为二维码分享\n·优化了投递体验，请前往APP查看。\n·增加了RGB的输入功能，再也不怕调半天调不准了"
+        },
         {
           "version": "2.0.2",
           "content": "·修复了壁纸选择界面没有删除按钮的问题\n·优化了壁纸投递\n·新增壁纸调节功能，支持三档模糊，9档压暗\n·新增清空壁纸，快速清理"
