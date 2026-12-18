@@ -32,10 +32,14 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "2.0.3",
+      "version": "2.0.4",
       "file_name": "downloads/双行数字Pro.face",
-      "versionCode": 131075,
+      "versionCode": 131076,
       "updatelogs": [
+        {
+          "version": "2.0.4",
+          "content": "·移除了部分内置的数字样式，增加样式投递功能\n·解决了澎湃4中lua被砍一刀的问题，澎湃4可以正常使用了\n·优化了使用体验 修复了一些问题"
+        },
         {
           "version": "2.0.3",
           "content": "·移除了垃圾的分享码功能，改为二维码分享\n·优化了投递体验，请前往APP查看。\n·增加了RGB的输入功能，再也不怕调半天调不准了"
@@ -83,10 +87,14 @@
       ]
     },
     "xmb10p": {
-      "version": "2.0.3",
+      "version": "2.0.4",
       "file_name": "downloads/双行数字Pro-xmb10p.face",
-      "versionCode": 131075,
+      "versionCode": 131076,
       "updatelogs": [
+        {
+          "version": "2.0.4",
+          "content": "·移除了部分内置的数字样式，增加样式投递功能\n·解决了澎湃4中lua被砍一刀的问题，澎湃4可以正常使用了\n·优化了使用体验 修复了一些问题"
+        },
         {
           "version": "2.0.3",
           "content": "·移除了垃圾的分享码功能，改为二维码分享\n·优化了投递体验，请前往APP查看。\n·增加了RGB的输入功能，再也不怕调半天调不准了"
