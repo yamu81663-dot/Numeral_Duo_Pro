@@ -32,10 +32,14 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "2.0.5",
+      "version": "2.0.6",
       "file_name": "downloads/双行数字Pro.face",
-      "versionCode": 131077,
+      "versionCode": 131078,
       "updatelogs": [
+        {
+          "version": "2.0.6",
+          "content": "新增伪装模式。"
+        },
         {
           "version": "2.0.5",
           "content": "修复了已知问题"
@@ -91,10 +95,14 @@
       ]
     },
     "xmb10p": {
-      "version": "2.0.5",
+      "version": "2.0.6",
       "file_name": "downloads/双行数字Pro-xmb10p.face",
-      "versionCode": 131077,
+      "versionCode": 131078,
       "updatelogs": [
+        {
+          "version": "2.0.6",
+          "content": "新增伪装模式。"
+        },
         {
           "version": "2.0.5",
           "content": "修复了已知问题"
